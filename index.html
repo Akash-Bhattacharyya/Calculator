@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="calculator">
+    <input type="text" placeholder="0" id="inputBox">
+
+    <!-- BASIC CALCULATOR -->
+    
+    <div id="basicCalc">
+      <div class="row">
+        <button class="operator">AC</button>
+        <button class="operator">DEL</button>
+        <button class="operator">%</button>
+        <button class="operator">÷</button>
+      </div>
+      <div class="row">
+        <button>7</button><button>8</button><button>9</button><button class="operator">×</button>
+      </div>
+      <div class="row">
+        <button>4</button><button>5</button><button>6</button><button class="operator">−</button>
+      </div>
+      <div class="row">
+        <button>1</button><button>2</button><button>3</button><button class="operator">+</button>
+      </div>
+      <div class="row">
+        <button>00</button><button>0</button><button class="operator">.</button><button class="eq">=</button>
+      </div>
+      <div class="row">
+        <button id="toScientific" class="modeBtn">Scientific Mode</button>
+      </div>
+    </div>
+
+    <!-- SCIENTIFIC CALCULATOR -->
+    <div id="sciCalc" class="hidden">
+      <!-- Row 1 -->
+      <div class="row">
+        <button class="operator">AC</button>
+        <button class="operator">(</button>
+        <button class="operator">)</button>
+        <button class="operator">DEL</button>
+      </div>
+      <!-- Row 2 -->
+      <div class="row">
+        <button class="operator">sin</button>
+        <button class="operator">cos</button>
+        <button class="operator">tan</button>
+        <button class="operator">log</button>
+      </div>
+      <!-- Row 3 -->
+      <div class="row">
+        <button class="operator">ln</button>
+        <button class="operator">e</button>
+        <button class="operator">π</button>
+        <button class="operator">x!</button>
+      </div>
+      <!-- Row 4 -->
+      <div class="row">
+        <button>7</button><button>8</button><button>9</button><button class="operator">÷</button>
+      </div>
+      <!-- Row 5 -->
+      <div class="row">
+        <button>4</button><button>5</button><button>6</button><button class="operator">×</button>
+      </div>
+      <!-- Row 6 -->
+      <div class="row">
+        <button>1</button><button>2</button><button>3</button><button class="operator">−</button>
+      </div>
+      <!-- Row 7 -->
+      <div class="row">
+        <button class="operator">√</button><button>0</button><button class="operator">xʸ</button><button class="operator">+</button>
+      </div>
+      <!-- ✅ Fixed Last Row -->
+      <div class="sci-last-row">
+        <button class="operator">.</button>
+        <button id="toBasic" class="modeBtn">Normal Mode</button>
+        <button class="eq">=</button>
+      </div>
+    </div>
+
+  </div>
+  <script src="script.js"></script>
+</body>
+
+</html>
