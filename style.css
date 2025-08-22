@@ -53,7 +53,7 @@ input {
   height: 55px;
   background: #444;
   color: white;
-  font-size: 18px;
+  font-size: 22px;
   border-radius: 12px;
   font-weight: bold;
 }
@@ -61,6 +61,7 @@ input {
 #toScientific.modeBtn:hover {
   background: #666;
 }
+
 
 
 /* Last row in scientific mode: 3 buttons */
@@ -92,6 +93,18 @@ button:hover {
 
 button:active {
   transform: scale(0.95);
+}
+
+/* Smaller buttons only in scientific mode */
+#sciCalc button {
+  height: 42px;   /* smaller height */
+  font-size: 22px; /* smaller text */
+  padding: 8px;
+}
+
+#toBasic.modeBtn {
+  font-size: 18px;
+  font-weight: bold;
 }
 
 .eq {
