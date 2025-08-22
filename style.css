@@ -172,3 +172,26 @@ button:active {
     height: 45px;
   }
 }
+@media (min-width: 1024px) and (max-width: 1440px) {
+  .calculator {
+    max-width: 360px;   /* shrink calculator width slightly */
+    padding: 18px;
+  }
+
+  input {
+    font-size: 28px;    /* slightly smaller input text */
+    padding: 12px;
+  }
+
+  button {
+    height: 50px;       /* shrink button height */
+    font-size: 20px;    /* shrink button text */
+  }
+
+  /* Scientific mode buttons even smaller */
+  #sciCalc button {
+    height: 42px;
+    font-size: 16px;
+    padding: 6px;
+  }
+}
